@@ -1,6 +1,8 @@
 # 一个新的 AI Coding 进化方向：Anthropic 开源编程语言 Rattle
 
 > 发布日期：2026-12-20
+>
+> 原文链接：https://github.com/Hccfly/rattle-ai-coding
 
 ## 一、当所有人都在优化 Agent
 
